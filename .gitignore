@@ -1,0 +1,28 @@
+# ── Environment ───────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Root node_modules ─────────────────────────────────
+node_modules/
+
+# ── Hardhat build outputs ─────────────────────────────
+artifacts/
+cache/
+coverage/
+typechain-types/
+types/
+/.gas-snapshot
+/snapshots
+/bundle
+
+# ── Frontend ──────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# ── OS / editor ───────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+*.log

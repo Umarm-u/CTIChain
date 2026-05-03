@@ -1,0 +1,20 @@
+{
+  "name": "cti-dapp",
+  "version": "1.0.0",
+  "description": "Blockchain-based Cyber Threat Intelligence Sharing DApp",
+  "main": "hardhat.config.cjs",
+  "type": "module",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "node": "npx hardhat node",
+    "deploy": "npx hardhat run scripts/deploy.cjs --network localhost",
+    "test": "npx hardhat test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.28.6"
+  }
+}
